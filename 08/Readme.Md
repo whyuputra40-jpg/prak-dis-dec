@@ -10,8 +10,8 @@ Berikut adalah kerangka laporan praktikum yang disesuaikan dengan struktur **Mod
 
 **Identitas Mahasiswa:**
 
-* **Nama:** [Isi Nama Lengkap]
-* **NIM:** [Isi NIM]
+* **Nama:** Avatar Dava Wahyuputra
+* **NIM:** 255410008
 * **Program Studi:** Informatika – Universitas Teknologi Digital Indonesia
 
 
@@ -54,6 +54,7 @@ Berikut adalah kerangka laporan praktikum yang disesuaikan dengan struktur **Mod
 ### 3.1. Persiapan Lingkungan (`uv` & Virtual Environment)
 
 * Pengecekan versi Python dan *pinning* Python 3.14.4 menggunakan `uv`.
+
 
 
 * Pembuatan dan aktivasi *virtual environment* (`.venv`).
