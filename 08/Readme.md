@@ -1,4 +1,3 @@
-Berikut adalah kerangka laporan praktikum yang disesuaikan dengan struktur **Modul 8: Arsitektur Microservices untuk Sistem Terdistribusi**:
 
 ---
 
