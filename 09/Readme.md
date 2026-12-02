@@ -131,11 +131,14 @@
 ### BAB VI: PENUTUP
 
 * **6.1 Kesimpulan**
-* Rangkuman hasil implementasi, perbandingan pengalaman pengembangan antara GraphQL dan gRPC, serta kendala yang ditemui beserta solusinya.
+***Kesimpulan**
 
+Berdasarkan praktikum Modul 9, dapat dipahami bahwa GraphQL dan gRPC merupakan teknologi yang dapat digunakan untuk komunikasi data dalam sistem terdistribusi. SQLite digunakan sebagai tempat penyimpanan data karyawan dengan berbagai tipe data, yaitu INTEGER, CHAR, VARCHAR, BOOLEAN, dan FLOAT.
 
-* **6.2 Saran**
-* Masukan untuk pengembangan sistem lebih lanjut (misalnya penambahan operasi *Mutation* pada GraphQL atau *Server Streaming* / `repeated` pada gRPC).
+Pada implementasi GraphQL, server berhasil menyediakan endpoint untuk mengambil seluruh data karyawan, kemudian client dapat mengakses dan menampilkan data tersebut. Sementara itu, pada implementasi gRPC, komunikasi dilakukan menggunakan Protocol Buffers melalui file `service.proto`. Client berhasil meminta data karyawan berdasarkan ID, menerima seluruh atribut data, serta mendapatkan respons NOT_FOUND ketika data yang diminta tidak tersedia.
+
+Dengan praktikum ini, dapat disimpulkan bahwa GraphQL dan gRPC dapat digunakan untuk membangun komunikasi antarlayanan dengan mekanisme yang berbeda sesuai kebutuhan sistem.
+
 
 
 
@@ -147,6 +150,3 @@
 
 
 
----
-
-Apakah Anda ingin kerangka ini langsung dibuatkan menjadi dokumen siap pakai (seperti file Word `.docx` atau PDF), atau ingin dibantu menyusun contoh kode untuk bagian **Bab V (Pembahasan Tugas)**?
