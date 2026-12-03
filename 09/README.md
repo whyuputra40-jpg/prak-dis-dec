@@ -1,5 +1,5 @@
 
-## Kerangka Laporan Praktikum Modul 9
+## Laporan Praktikum Modul 9
 
 **Judul:** Arsitektur Microservices untuk Sistem Terdistribusi: GraphQL dan gRPC
 **Nama : Avatar Dava Wahyuputra**
