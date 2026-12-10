@@ -194,16 +194,10 @@ proses penghentian seluruh node pada klaster YugabyteDB setelah keluar dari sesi
 
 ### **BAB IV: TUGAS SERTIFIKASI YUGABYTE UNIVERSITY**
 
-*(Menjawab Tugas 2 pada modul)*
 
-* **4.1 Informasi Kursus dan Sertifikasi**
-* Nama kursus/sertifikasi yang diambil di Yugabyte University (`[https://university.yugabyte.com/](https://university.yugabyte.com/)`).
-* Ringkasan materi yang dipelajari selama pengambilan sertifikasi.
-
-
-* **4.2 Bukti Sertifikat dan Tautan GitHub**
+* **4.1 Bukti Sertifikat dan **
 * Lampiran gambar sertifikat kelulusan yang telah diperoleh.
-* Tautan (*link*) repositori/profil GitHub tempat sertifikat tersebut ditampilkan serta tangkapan layar halaman GitHub-nya.
+<img width="400" height="400" alt="5bdcfab6c751f61e088a9db30e9a4197" src="https://github.com/user-attachments/assets/d80ec912-8355-441b-b363-b82859edfa67" />
 
 
 
@@ -216,17 +210,6 @@ proses penghentian seluruh node pada klaster YugabyteDB setelah keluar dari sesi
 * **5.1 Kesimpulan**
 * Poin-poin kesimpulan mengenai pembentukan klaster terdistribusi di YugabyteDB, mekanisme *fault tolerance* antar-zona, serta kapan waktu yang tepat menggunakan *Range Sharding* maupun *Hash Sharding*.
 
-
-* **5.2 Saran**
-* Kendala yang ditemui selama praktikum (misalnya terkait konfigurasi `ulimit` atau memori di WSL/Linux) beserta saran perbaikannya.
-
-
-
----
-
-### **DAFTAR PUSTAKA**
-
-* Referensi modul praktikum dan dokumentasi resmi YugabyteDB (`docs.yugabyte.com`).
 
 
 
